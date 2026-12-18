@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Africa Power Clock | Tracking Africa's Electricity Access Gap</title>
+    <meta
+      name="description"
+      content="Track the estimated number of people living without electricity across Africa, explore country-level progress and discover how close the continent is to universal electricity access."
+    />
+    <meta name="author" content="Brendon Mahere" />
+    <meta name="theme-color" content="#FAF9F6" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Africa Power Clock" />
+    <meta property="og:title" content="Africa Power Clock" />
+    <meta property="og:description" content="Are we electrifying Africa faster than its population is growing? A live modelled estimate of electricity access in 54 countries." />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Africa Power Clock. Are we electrifying Africa faster than its population is growing?" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="%BASE_URL%favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="%BASE_URL%data/countries.json" as="fetch" crossorigin />
+    <link rel="preload" href="%BASE_URL%data/metadata.json" as="fetch" crossorigin />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Dataset",
+        "name": "Africa Power Clock",
+        "description": "Historical and modelled estimates of the population with and without electricity access in Africa's 54 countries, derived from World Bank World Development Indicators.",
+        "creator": { "@type": "Person", "name": "Brendon Mahere" },
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "isAccessibleForFree": true,
+        "spatialCoverage": "Africa",
+        "temporalCoverage": "2000/2030"
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <p style="max-width: 40rem; margin: 4rem auto; padding: 0 1rem; font: 18px/1.5 sans-serif">
+        Africa Power Clock calculates its estimate in your browser, so it needs JavaScript. The underlying data is available without it:
+        <a href="%BASE_URL%data/africa-total.csv">continental totals</a> and
+        <a href="%BASE_URL%data/electricity-access.csv">country data</a>.
+      </p>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,30 @@
+{
+  "retrievedAt": "2026-12-18T21:54:14Z",
+  "retrievedBy": "The same World Bank API requests issued from a web browser, because the machine that built the first release could not reach api.worldbank.org directly. SHA-256 digests computed in the browser matched the stored values. Later refreshes use scripts/fetch_data.py.",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "indicators": {
+    "EG.ELC.ACCS.ZS": {
+      "name": "Access to electricity (% of population)",
+      "page": "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS",
+      "request": "https://api.worldbank.org/v2/country/AGO;BDI;BEN;BFA;BWA;CAF;CIV;CMR;COD;COG;COM;CPV;DJI;DZA;EGY;ERI;ETH;GAB;GHA;GIN;GMB;GNB;GNQ;KEN;LBR;LBY;LSO;MAR;MDG;MLI;MOZ;MRT;MUS;MWI;NAM;NER;NGA;RWA;SDN;SEN;SLE;SOM;SSD;STP;SWZ;SYC;TCD;TGO;TUN;TZA;UGA;ZAF;ZMB;ZWE;SSF;AFE;AFW/indicator/EG.ELC.ACCS.ZS?format=json&per_page=20000&date=2000:2026",
+      "sourceLastUpdated": "2026-12-16"
+    },
+    "SP.POP.TOTL": {
+      "name": "Population, total",
+      "page": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+      "request": "https://api.worldbank.org/v2/country/AGO;BDI;BEN;BFA;BWA;CAF;CIV;CMR;COD;COG;COM;CPV;DJI;DZA;EGY;ERI;ETH;GAB;GHA;GIN;GMB;GNB;GNQ;KEN;LBR;LBY;LSO;MAR;MDG;MLI;MOZ;MRT;MUS;MWI;NAM;NER;NGA;RWA;SDN;SEN;SLE;SOM;SSD;STP;SWZ;SYC;TCD;TGO;TUN;TZA;UGA;ZAF;ZMB;ZWE;SSF;AFE;AFW/indicator/SP.POP.TOTL?format=json&per_page=20000&date=2000:2026",
+      "sourceLastUpdated": "2026-12-16"
+    }
+  },
+  "files": {
+    "EG.ELC.ACCS.ZS.csv": {
+      "sha256": "a1a5c70d75ddfbd381868744de1095932287322ff924e3938c6b7d1e0e8f33e4",
+      "observations": 1334
+    },
+    "SP.POP.TOTL.csv": {
+      "sha256": "f4708a3a5b93f7e84534014e511f9b3ecc9ea76920a3c741e59484b5f6bd3d97",
+      "observations": 1404
+    }
+  }
+}

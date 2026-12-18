@@ -1,0 +1,12 @@
+{
+  "modelVersion": "1.1.0",
+  "weights": [0.2, 0.2, 0.2, 0.2, 0.2],
+  "minAnnualChanges": 2,
+  "referenceMonth": 7,
+  "referenceDay": 1,
+  "universalAccessThresholdPct": 99.95,
+  "steadyThresholdShareOfPopulation": 0.0005,
+  "historyStartYear": 2000,
+  "targetYear": 2030,
+  "staleAfterYears": 4
+}

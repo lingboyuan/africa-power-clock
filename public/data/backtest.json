@@ -1,0 +1,243 @@
+{
+  "modelVersion": "1.1.0",
+  "used": "simple",
+  "firstOrigin": 2010,
+  "lastOrigin": 2023,
+  "lastYear": 2024,
+  "methods": [
+    {
+      "method": "simple",
+      "label": "Simple five-year average",
+      "horizons": [
+        {
+          "horizon": 1,
+          "tests": 14,
+          "meanAbsErrorPct": 1.58,
+          "meanErrorPct": 0.58,
+          "maxAbsErrorPct": 6.42,
+          "countryErrorPoints": 1.79,
+          "directionCorrect": 10
+        },
+        {
+          "horizon": 2,
+          "tests": 13,
+          "meanAbsErrorPct": 1.76,
+          "meanErrorPct": 1.07,
+          "maxAbsErrorPct": 5.82,
+          "countryErrorPoints": 2.51,
+          "directionCorrect": 8
+        },
+        {
+          "horizon": 3,
+          "tests": 12,
+          "meanAbsErrorPct": 2.22,
+          "meanErrorPct": 1.75,
+          "maxAbsErrorPct": 7.58,
+          "countryErrorPoints": 3.1,
+          "directionCorrect": 7
+        },
+        {
+          "horizon": 4,
+          "tests": 11,
+          "meanAbsErrorPct": 3.19,
+          "meanErrorPct": 2.61,
+          "maxAbsErrorPct": 7.37,
+          "countryErrorPoints": 3.85,
+          "directionCorrect": 6
+        },
+        {
+          "horizon": 5,
+          "tests": 10,
+          "meanAbsErrorPct": 4.05,
+          "meanErrorPct": 4.05,
+          "maxAbsErrorPct": 8.32,
+          "countryErrorPoints": 4.56,
+          "directionCorrect": 5
+        }
+      ]
+    },
+    {
+      "method": "weighted",
+      "label": "Average weighted to recent years",
+      "horizons": [
+        {
+          "horizon": 1,
+          "tests": 14,
+          "meanAbsErrorPct": 1.81,
+          "meanErrorPct": 0.47,
+          "maxAbsErrorPct": 6.83,
+          "countryErrorPoints": 1.89,
+          "directionCorrect": 8
+        },
+        {
+          "horizon": 2,
+          "tests": 13,
+          "meanAbsErrorPct": 2.38,
+          "meanErrorPct": 0.85,
+          "maxAbsErrorPct": 6.48,
+          "countryErrorPoints": 2.75,
+          "directionCorrect": 8
+        },
+        {
+          "horizon": 3,
+          "tests": 12,
+          "meanAbsErrorPct": 3.09,
+          "meanErrorPct": 1.35,
+          "maxAbsErrorPct": 8.81,
+          "countryErrorPoints": 3.36,
+          "directionCorrect": 7
+        },
+        {
+          "horizon": 4,
+          "tests": 11,
+          "meanAbsErrorPct": 4.46,
+          "meanErrorPct": 2.24,
+          "maxAbsErrorPct": 8.98,
+          "countryErrorPoints": 4.19,
+          "directionCorrect": 5
+        },
+        {
+          "horizon": 5,
+          "tests": 10,
+          "meanAbsErrorPct": 4.88,
+          "meanErrorPct": 3.23,
+          "maxAbsErrorPct": 10.34,
+          "countryErrorPoints": 4.94,
+          "directionCorrect": 6
+        }
+      ]
+    },
+    {
+      "method": "latest",
+      "label": "Most recent annual change",
+      "horizons": [
+        {
+          "horizon": 1,
+          "tests": 14,
+          "meanAbsErrorPct": 2.74,
+          "meanErrorPct": 0.27,
+          "maxAbsErrorPct": 7.84,
+          "countryErrorPoints": 2.55,
+          "directionCorrect": 5
+        },
+        {
+          "horizon": 2,
+          "tests": 13,
+          "meanAbsErrorPct": 4.53,
+          "meanErrorPct": 0.54,
+          "maxAbsErrorPct": 11.32,
+          "countryErrorPoints": 4.2,
+          "directionCorrect": 5
+        },
+        {
+          "horizon": 3,
+          "tests": 12,
+          "meanAbsErrorPct": 6.27,
+          "meanErrorPct": 0.64,
+          "maxAbsErrorPct": 17.54,
+          "countryErrorPoints": 5.46,
+          "directionCorrect": 4
+        },
+        {
+          "horizon": 4,
+          "tests": 11,
+          "meanAbsErrorPct": 9.14,
+          "meanErrorPct": 1.74,
+          "maxAbsErrorPct": 22.8,
+          "countryErrorPoints": 7.04,
+          "directionCorrect": 2
+        },
+        {
+          "horizon": 5,
+          "tests": 10,
+          "meanAbsErrorPct": 10.46,
+          "meanErrorPct": 2.54,
+          "maxAbsErrorPct": 25.88,
+          "countryErrorPoints": 8.41,
+          "directionCorrect": 4
+        }
+      ]
+    },
+    {
+      "method": "constant",
+      "label": "Constant access rate",
+      "horizons": [
+        {
+          "horizon": 1,
+          "tests": 14,
+          "meanAbsErrorPct": 2.87,
+          "meanErrorPct": 2.86,
+          "maxAbsErrorPct": 8.28,
+          "countryErrorPoints": 2.07,
+          "directionCorrect": 7
+        },
+        {
+          "horizon": 2,
+          "tests": 13,
+          "meanAbsErrorPct": 5.53,
+          "meanErrorPct": 5.53,
+          "maxAbsErrorPct": 9.56,
+          "countryErrorPoints": 3.25,
+          "directionCorrect": 6
+        },
+        {
+          "horizon": 3,
+          "tests": 12,
+          "meanAbsErrorPct": 8.24,
+          "meanErrorPct": 8.24,
+          "maxAbsErrorPct": 13.12,
+          "countryErrorPoints": 4.45,
+          "directionCorrect": 4
+        },
+        {
+          "horizon": 4,
+          "tests": 11,
+          "meanAbsErrorPct": 11.13,
+          "meanErrorPct": 11.13,
+          "maxAbsErrorPct": 14.68,
+          "countryErrorPoints": 5.78,
+          "directionCorrect": 5
+        },
+        {
+          "horizon": 5,
+          "tests": 10,
+          "meanAbsErrorPct": 14.11,
+          "meanErrorPct": 14.11,
+          "maxAbsErrorPct": 17.46,
+          "countryErrorPoints": 7.08,
+          "directionCorrect": 3
+        }
+      ]
+    }
+  ],
+  "sensitivity": [
+    {
+      "method": "simple",
+      "label": "Simple five-year average",
+      "deficit": 571901324,
+      "annualChange": -4122287,
+      "dailyChange": -11294
+    },
+    {
+      "method": "weighted",
+      "label": "Average weighted to recent years",
+      "deficit": 567430866,
+      "annualChange": -5785357,
+      "dailyChange": -15850
+    },
+    {
+      "method": "latest",
+      "label": "Most recent annual change",
+      "deficit": 558954041,
+      "annualChange": -7680143,
+      "dailyChange": -21041
+    },
+    {
+      "method": "constant",
+      "label": "Constant access rate",
+      "deficit": 618056656,
+      "annualChange": 14775987,
+      "dailyChange": 40482
+    }
+  ]
+}

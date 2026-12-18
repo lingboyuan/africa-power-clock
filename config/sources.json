@@ -1,0 +1,18 @@
+{
+  "apiBase": "https://api.worldbank.org/v2",
+  "indicators": {
+    "access": {
+      "code": "EG.ELC.ACCS.ZS",
+      "name": "Access to electricity (% of population)",
+      "page": "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS"
+    },
+    "population": {
+      "code": "SP.POP.TOTL",
+      "name": "Population, total",
+      "page": "https://data.worldbank.org/indicator/SP.POP.TOTL"
+    }
+  },
+  "referenceAggregates": ["SSF", "AFE", "AFW"],
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/"
+}
