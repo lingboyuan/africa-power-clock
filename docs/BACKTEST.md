@@ -53,7 +53,7 @@ Origins 2010 to 2023, tested against published data up to 2024. Each forecast us
 
 | Method | Estimated deficit | Net change per year | Net change per day |
 |---|---:|---:|---:|
-| **Simple five-year average (used on the site)** | 571,901,324 | -4,122,287 | -11,294 |
-| Average weighted to recent years | 567,430,866 | -5,785,357 | -15,850 |
-| Most recent annual change | 558,954,041 | -7,680,143 | -21,041 |
-| Constant access rate | 618,056,656 | +14,775,987 | +40,482 |
+| **Simple five-year average (used on the site)** | 571,900,636 | -4,122,287 | -11,294 |
+| Average weighted to recent years | 567,429,901 | -5,785,357 | -15,850 |
+| Most recent annual change | 558,952,759 | -7,680,143 | -21,041 |
+| Constant access rate | 618,059,121 | +14,775,987 | +40,482 |

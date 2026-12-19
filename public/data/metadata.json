@@ -19,11 +19,11 @@
     "targetYear": 2030,
     "staleAfterYears": 4
   },
-  "retrievedAt": "2026-12-18T21:54:14Z",
-  "processedAt": "2026-12-18T23:35:46Z",
+  "retrievedAt": "2026-12-19T01:03:27Z",
+  "processedAt": "2026-12-19T01:03:27Z",
   "latestAccessYear": 2024,
   "latestPopulationYear": 2025,
-  "deficitWhenProcessed": 571901324,
+  "deficitWhenProcessed": 571900636,
   "sources": [
     {
       "code": "EG.ELC.ACCS.ZS",

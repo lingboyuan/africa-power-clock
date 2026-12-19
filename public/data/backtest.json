@@ -214,28 +214,28 @@
     {
       "method": "simple",
       "label": "Simple five-year average",
-      "deficit": 571901324,
+      "deficit": 571900636,
       "annualChange": -4122287,
       "dailyChange": -11294
     },
     {
       "method": "weighted",
       "label": "Average weighted to recent years",
-      "deficit": 567430866,
+      "deficit": 567429901,
       "annualChange": -5785357,
       "dailyChange": -15850
     },
     {
       "method": "latest",
       "label": "Most recent annual change",
-      "deficit": 558954041,
+      "deficit": 558952759,
       "annualChange": -7680143,
       "dailyChange": -21041
     },
     {
       "method": "constant",
       "label": "Constant access rate",
-      "deficit": 618056656,
+      "deficit": 618059121,
       "annualChange": 14775987,
       "dailyChange": 40482
     }

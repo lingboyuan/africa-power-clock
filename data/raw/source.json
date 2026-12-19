@@ -1,6 +1,6 @@
 {
-  "retrievedAt": "2026-12-18T21:54:14Z",
-  "retrievedBy": "The same World Bank API requests issued from a web browser, because the machine that built the first release could not reach api.worldbank.org directly. SHA-256 digests computed in the browser matched the stored values. Later refreshes use scripts/fetch_data.py.",
+  "retrievedAt": "2026-12-19T01:03:27Z",
+  "retrievedBy": "scripts/fetch_data.py",
   "licence": "CC BY 4.0",
   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
   "indicators": {
