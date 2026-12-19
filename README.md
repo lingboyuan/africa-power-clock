@@ -4,7 +4,7 @@
 
 Africa Power Clock is a live, modelled estimate of how many people in Africa live without electricity. It covers all 54 countries and is built on public World Bank data.
 
-**Live site:** [lingboyuan-netizen.github.io/africa-power-clock](https://lingboyuan-netizen.github.io/africa-power-clock/)
+**Live site:** [lingboyuan.github.io/africa-power-clock](https://lingboyuan.github.io/africa-power-clock/)
 
 ![Africa Power Clock home page showing the live counter](docs/assets/screenshot.png)
 
