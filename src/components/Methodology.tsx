@@ -104,7 +104,7 @@ export function Methodology({ data }: { data: SiteData }) {
       </div>
 
       <dl className="data-status">
-        <div><dt>Data refreshed</dt><dd>{date(m.retrievedAt)}</dd></div>
+        <div><dt>Data last checked</dt><dd>{date(m.retrievedAt)}</dd></div>
         <div><dt>Latest access data</dt><dd>{m.latestAccessYear}</dd></div>
         <div><dt>Latest population data</dt><dd>{m.latestPopulationYear}</dd></div>
         <div><dt>Countries covered</dt><dd>{q.countriesWithData} of {q.countriesExpected}</dd></div>

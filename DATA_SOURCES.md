@@ -17,7 +17,7 @@ The exact request addresses, retrieval time and SHA-256 digests of the stored fi
 
 ### How the first snapshot was collected
 
-The machine that built version 1.0.0 could not reach `api.worldbank.org` directly. The same API requests were issued from a web browser on 18 December 2026, and SHA-256 digests calculated in the browser matched the stored values. The World Bank listed both series as last updated on 16 December 2026. `scripts/fetch_data.py` was tested against a local server that copies the API's format and faults. Its first run against the live API will be the first run of the **Update data** workflow.
+The machine that built version 1.0.0 could not reach `api.worldbank.org` directly. The same API requests were issued from a web browser on 18 December 2026, and SHA-256 digests calculated in the browser matched the stored values. The World Bank listed both series as last updated on 16 December 2026. `scripts/fetch_data.py` was tested against a local server that copies the API's format and faults. Its first run against the live API, on 19 December 2026, downloaded files identical to the ones collected by browser.
 
 ### Coverage
 

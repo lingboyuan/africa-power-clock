@@ -72,8 +72,6 @@ h3:focus { outline: none; }
 
 .site-header::after { content: ''; position: absolute; bottom: 0; left: var(--gutter); right: var(--gutter); border-bottom: 1px solid var(--rule); }
 .brand { display: inline-flex; align-items: center; gap: 11px; min-height: 44px; font-family: var(--serif); font-weight: 600; font-size: 21px; letter-spacing: -0.01em; text-decoration: none; white-space: nowrap; }
-.refreshed { flex: 1; font-size: 15px; color: var(--muted); padding-left: 24px; border-left: 1px solid var(--rule); margin-left: -8px; white-space: nowrap; }
-.refreshed-mobile { display: none; }
 .site-header nav { display: flex; gap: 4px 28px; }
 .site-header nav a { display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; text-decoration: none; }
 .site-header nav a:hover { text-decoration: underline; }
@@ -345,9 +343,6 @@ thead button:hover { text-decoration: underline; text-underline-offset: 0.2em; }
 }
 
 @media (max-width: 899px) {
-  .refreshed { display: none; }
-  .refreshed-mobile { display: inline; }
-
   .table-tools { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .table-tools .field:first-child { grid-column: 1 / -1; }
   .table-tools .button { grid-column: 1 / -1; justify-self: stretch; }

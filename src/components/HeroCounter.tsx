@@ -1,5 +1,5 @@
 import { useNow } from '../lib/counter';
-import { approximate, date, direction, integer, interval, percent } from '../lib/formatting';
+import { approximate, direction, integer, interval, percent } from '../lib/formatting';
 import { accessRate, dailyRate, totalAt } from '../lib/model';
 import type { SiteData } from '../lib/data';
 import { PauseButton } from './Controls';
@@ -70,7 +70,6 @@ export function HeroCounter({ data }: { data: SiteData | null }) {
           )}
         </p>
         <p className="hero-meta">
-          <span className="refreshed-mobile">Data refreshed {date(metadata.retrievedAt)}</span>
           <PauseButton />
         </p>
       </div>

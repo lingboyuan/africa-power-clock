@@ -38,7 +38,7 @@ export function App() {
   return (
     <>
       <a className="skip-link" href="#overview">Skip to content</a>
-      <Header refreshed={state.status === 'ready' ? state.data.metadata.retrievedAt : null} />
+      <Header />
       {state.status === 'ready' ? (
         <Page data={state.data} />
       ) : (
@@ -127,7 +127,7 @@ function Page({ data }: { data: SiteData }) {
       <Guard><Methodology data={data} /></Guard>
       <About />
       </main>
-      <Footer countries={countries} selected={selected} />
+      <Footer countries={countries} selected={selected} lastChecked={metadata.retrievedAt} />
     </>
   );
 }

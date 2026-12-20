@@ -4,14 +4,13 @@ import type { Country } from '../lib/types';
 import { Logo } from './Logo';
 import { ShareBar } from './Share';
 
-export function Header({ refreshed }: { refreshed: string | null }) {
+export function Header() {
   return (
     <header className="site-header wrap">
       <a className="brand" href="#overview">
         <Logo />
         <span>{site.name}</span>
       </a>
-      {refreshed && <p className="refreshed">Data refreshed {date(refreshed)}</p>}
       <nav aria-label="Main">
         <a href="#overview">Overview</a>
         <a href="#map">Map</a>
@@ -48,7 +47,14 @@ export function About() {
   );
 }
 
-export function Footer({ countries, selected }: { countries: Country[]; selected: string | null }) {
+interface FooterProps {
+  countries: Country[];
+  selected: string | null;
+  /** When the World Bank was last asked for new figures. */
+  lastChecked: string;
+}
+
+export function Footer({ countries, selected, lastChecked }: FooterProps) {
   return (
     <footer className="site-footer">
       <div className="wrap">
@@ -66,9 +72,10 @@ export function Footer({ countries, selected }: { countries: Country[]; selected
           {links.issues && <li><a href={links.issues}>Report an issue</a></li>}
         </ul>
         <ShareBar countries={countries} selected={selected} />
-        <p className="licence">
-          Code under the MIT licence. Data from the World Bank under CC BY 4.0. Boundaries from Natural Earth, public domain.
-        </p>
+        <div className="licence">
+          <p>World Bank data last checked {date(lastChecked)}.</p>
+          <p>Code under the MIT licence. Data from the World Bank under CC BY 4.0. Boundaries from Natural Earth, public domain.</p>
+        </div>
       </div>
     </footer>
   );
